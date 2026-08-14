@@ -1,0 +1,501 @@
+restaurant_id,restaurant_name,category,city,rating,avg_preparation_time,price_range
+REST_0001,"Brown, Valencia and Crawford",South Indian,Hyderabad,4.2,42,Premium
+REST_0002,Holmes-Aguirre,Cafe,Chennai,3.0,41,Mid-Range
+REST_0003,Diaz Inc,Cafe,Bangalore,4.0,18,Premium
+REST_0004,Fernandez-Miller,Desserts,Hyderabad,4.5,20,Mid-Range
+REST_0005,White Ltd,Indian,Delhi,3.1,15,Mid-Range
+REST_0006,Murphy-Moore,Fast Food,Mumbai,3.8,39,Mid-Range
+REST_0007,Shelton-Keller,Indian,Chennai,3.9,24,Budget
+REST_0008,Waters PLC,Indian,Hyderabad,4.9,39,Mid-Range
+REST_0009,Giles-Mcdaniel,South Indian,Pune,4.0,27,Mid-Range
+REST_0010,Hudson-Oconnor,North Indian,Hyderabad,4.5,21,Premium
+REST_0011,"Curtis, Giles and Jones",Indian,Chennai,3.6,13,Mid-Range
+REST_0012,"Taylor, Bradley and Novak",North Indian,Delhi,4.6,25,Mid-Range
+REST_0013,"Friedman, Grant and Ferguson",South Indian,Chennai,3.6,32,Mid-Range
+REST_0014,"Adams, Jordan and Lynch",Fast Food,Delhi,3.9,20,Mid-Range
+REST_0015,Logan-Parrish,Cafe,Pune,4.0,33,Mid-Range
+REST_0016,Martinez Inc,South Indian,Chennai,4.9,31,Budget
+REST_0017,Yates-Bean,Desserts,Hyderabad,3.1,24,Budget
+REST_0018,"Blair, Bates and Daniels",Healthy,Bangalore,3.4,24,Mid-Range
+REST_0019,"George, Holt and Romero",Chinese,Bangalore,4.4,19,Premium
+REST_0020,Wong-Evans,North Indian,Pune,4.2,37,Budget
+REST_0021,"Morgan, Moss and Hunt",Italian,Hyderabad,3.5,26,Premium
+REST_0022,"Jones, Miller and Reed",Chinese,Bangalore,3.6,31,Budget
+REST_0023,"Gardner, Ellis and Patrick",Indian,Pune,3.7,32,Mid-Range
+REST_0024,Dominguez Group,Fast Food,Delhi,3.9,38,Budget
+REST_0025,Kelly and Sons,Desserts,Hyderabad,4.6,31,Budget
+REST_0026,Woodard Group,Italian,Delhi,3.0,20,Budget
+REST_0027,Myers-Gonzalez,South Indian,Hyderabad,4.8,38,Budget
+REST_0028,"Lopez, Peck and Hayes",Cafe,Delhi,3.8,41,Budget
+REST_0029,Deleon-Stuart,South Indian,Delhi,3.5,23,Budget
+REST_0030,Ball Ltd,South Indian,Bangalore,4.0,27,Budget
+REST_0031,Simpson-Patel,Healthy,Hyderabad,4.3,43,Budget
+REST_0032,Weaver-Vincent,Desserts,Chennai,3.1,32,Budget
+REST_0033,"Herman, Wagner and Higgins",Desserts,Bangalore,4.4,41,Mid-Range
+REST_0034,Hood and Sons,Indian,Delhi,4.5,12,Mid-Range
+REST_0035,Black-Gonzalez,Indian,Delhi,3.3,31,Budget
+REST_0036,"Johnson, Schneider and Flores",Chinese,Chennai,3.3,32,Budget
+REST_0037,"Smith, Schneider and Fleming",Desserts,Chennai,3.4,13,Mid-Range
+REST_0038,Wood Ltd,Cafe,Delhi,4.6,22,Budget
+REST_0039,Ware-Alvarado,Indian,Chennai,3.5,41,Mid-Range
+REST_0040,Campos-Price,Fast Food,Mumbai,4.6,38,Budget
+REST_0041,"Harvey, Jennings and Carroll",Healthy,Bangalore,4.1,19,Budget
+REST_0042,Nunez and Sons,Chinese,Hyderabad,4.5,22,Budget
+REST_0043,Yoder-Thompson,Italian,Chennai,4.1,26,Budget
+REST_0044,"Cooper, Brooks and King",North Indian,Chennai,3.7,11,Mid-Range
+REST_0045,"Long, Watkins and Gonzalez",Cafe,Mumbai,4.8,26,Budget
+REST_0046,Serrano-Carr,Italian,Hyderabad,4.4,35,Premium
+REST_0047,Little Ltd,Fast Food,Mumbai,4.0,14,Budget
+REST_0048,Sutton Ltd,Healthy,Hyderabad,4.3,34,Premium
+REST_0049,"Bradford, Clarke and Greer",Healthy,Bangalore,4.2,18,Budget
+REST_0050,Cline and Sons,Cafe,Chennai,3.7,37,Budget
+REST_0051,"Horne, Bradshaw and Michael",South Indian,Bangalore,3.8,31,Mid-Range
+REST_0052,Sullivan-Green,Biryani,Hyderabad,3.6,38,Budget
+REST_0053,"Becker, Murphy and Patel",Healthy,Chennai,5.0,44,Mid-Range
+REST_0054,Bowen-Randolph,Desserts,Mumbai,4.2,29,Mid-Range
+REST_0055,Sloan LLC,Biryani,Delhi,3.2,14,Mid-Range
+REST_0056,Jackson-Johnston,Desserts,Mumbai,4.0,41,Budget
+REST_0057,Shah-Walker,South Indian,Delhi,3.1,19,Mid-Range
+REST_0058,"Walker, Moreno and Harrington",South Indian,Mumbai,3.6,26,Mid-Range
+REST_0059,Garcia-Dalton,South Indian,Hyderabad,3.9,24,Mid-Range
+REST_0060,"Rodriguez, Page and Wood",Indian,Bangalore,4.1,18,Budget
+REST_0061,Lynn Group,North Indian,Delhi,5.0,41,Premium
+REST_0062,"Baker, Hughes and Horn",South Indian,Hyderabad,5.0,32,Premium
+REST_0063,Smith-Flores,Desserts,Bangalore,3.2,20,Premium
+REST_0064,Mejia-Mitchell,Desserts,Bangalore,4.1,22,Mid-Range
+REST_0065,Walker-Lee,Chinese,Chennai,4.6,27,Mid-Range
+REST_0066,"Hanson, Rich and English",North Indian,Chennai,3.5,18,Budget
+REST_0067,"Jones, Collier and Sloan",Cafe,Chennai,4.5,14,Premium
+REST_0068,"Washington, Williams and Boyd",Cafe,Delhi,4.8,31,Premium
+REST_0069,"Cook, Young and Leon",North Indian,Delhi,4.3,41,Budget
+REST_0070,Roberson and Sons,Italian,Bangalore,3.7,11,Budget
+REST_0071,Parker-Nguyen,Indian,Delhi,4.8,30,Premium
+REST_0072,Rodriguez-Carey,Biryani,Bangalore,4.8,37,Budget
+REST_0073,Rodriguez Ltd,Cafe,Hyderabad,4.4,33,Budget
+REST_0074,Diaz and Sons,South Indian,Mumbai,3.7,33,Premium
+REST_0075,Alvarez-Singleton,Cafe,Bangalore,4.6,23,Mid-Range
+REST_0076,"Davis, Lindsey and West",South Indian,Bangalore,3.6,36,Premium
+REST_0077,Williams-Moyer,Desserts,Hyderabad,3.5,33,Budget
+REST_0078,Cisneros-Hernandez,South Indian,Chennai,4.0,15,Budget
+REST_0079,"Lang, Campbell and Carrillo",South Indian,Pune,5.0,35,Mid-Range
+REST_0080,Johnson LLC,Indian,Chennai,4.6,24,Mid-Range
+REST_0081,Bryant PLC,Chinese,Chennai,4.5,38,Budget
+REST_0082,"Gould, Martinez and Vargas",South Indian,Bangalore,3.9,19,Premium
+REST_0083,Hoffman-Jacobs,Biryani,Bangalore,3.6,37,Premium
+REST_0084,Todd Inc,Italian,Delhi,4.7,18,Budget
+REST_0085,Ward-Young,Indian,Delhi,4.1,30,Budget
+REST_0086,"Rose, Gates and Bailey",Chinese,Mumbai,4.6,19,Budget
+REST_0087,Wu LLC,Italian,Mumbai,4.0,13,Mid-Range
+REST_0088,"Lamb, Pacheco and Patterson",Healthy,Pune,4.5,13,Budget
+REST_0089,Sosa PLC,Desserts,Delhi,4.7,15,Mid-Range
+REST_0090,"Perry, Webster and Ryan",Fast Food,Bangalore,3.8,35,Mid-Range
+REST_0091,Evans-Jackson,Desserts,Hyderabad,3.0,25,Premium
+REST_0092,Mccarthy-Dixon,Healthy,Delhi,3.5,17,Budget
+REST_0093,"Barry, Ramirez and Chen",Italian,Bangalore,4.8,37,Mid-Range
+REST_0094,"Chapman, Oconnell and Hogan",North Indian,Delhi,4.4,25,Mid-Range
+REST_0095,Cobb-Skinner,Desserts,Chennai,4.5,10,Mid-Range
+REST_0096,Thompson-Anderson,Cafe,Delhi,3.7,28,Premium
+REST_0097,"Lozano, Ponce and Burnett",Biryani,Pune,4.4,26,Mid-Range
+REST_0098,Duke-Johnson,Healthy,Chennai,4.3,37,Premium
+REST_0099,Khan Inc,Biryani,Bangalore,3.4,21,Budget
+REST_0100,Solis LLC,Indian,Chennai,4.9,15,Mid-Range
+REST_0101,"Hall, Holland and Hall",Healthy,Delhi,3.7,16,Mid-Range
+REST_0102,Anderson Inc,South Indian,Chennai,3.7,17,Premium
+REST_0103,Oneill-Jones,North Indian,Pune,3.7,12,Budget
+REST_0104,Nguyen Group,Chinese,Hyderabad,3.2,30,Budget
+REST_0105,Boyd Ltd,Chinese,Chennai,4.2,17,Mid-Range
+REST_0106,"Simmons, Rojas and Fleming",Fast Food,Pune,3.5,37,Budget
+REST_0107,Turner-Rosales,Fast Food,Chennai,4.6,39,Mid-Range
+REST_0108,"Jensen, Cruz and Harvey",South Indian,Mumbai,3.8,41,Premium
+REST_0109,"Henry, Porter and Jefferson",Biryani,Hyderabad,3.9,20,Premium
+REST_0110,Henderson Ltd,Indian,Bangalore,4.3,29,Budget
+REST_0111,Ball-Carter,Cafe,Pune,4.5,25,Budget
+REST_0112,Hernandez-Smith,Fast Food,Chennai,3.5,34,Mid-Range
+REST_0113,Singleton-Mercer,Healthy,Hyderabad,4.9,18,Mid-Range
+REST_0114,"Jackson, Wood and Clark",Desserts,Bangalore,4.2,12,Mid-Range
+REST_0115,Fox and Sons,Italian,Hyderabad,3.0,25,Mid-Range
+REST_0116,"Daniels, Velasquez and Mclaughlin",North Indian,Pune,3.8,21,Mid-Range
+REST_0117,Huff and Sons,Healthy,Mumbai,3.9,24,Budget
+REST_0118,Obrien Ltd,Desserts,Pune,4.6,13,Mid-Range
+REST_0119,Sims PLC,Biryani,Pune,3.6,32,Budget
+REST_0120,Brown Ltd,Biryani,Bangalore,3.7,36,Budget
+REST_0121,Mcclure PLC,Indian,Bangalore,3.1,22,Mid-Range
+REST_0122,Perry Group,South Indian,Chennai,3.6,30,Mid-Range
+REST_0123,Harris PLC,Biryani,Delhi,4.4,38,Mid-Range
+REST_0124,Cooper-Patel,Chinese,Pune,4.3,38,Budget
+REST_0125,Powell-Mccarthy,North Indian,Bangalore,3.2,20,Budget
+REST_0126,"Bryant, Buchanan and Yoder",Chinese,Pune,3.2,37,Budget
+REST_0127,Marshall-Green,Italian,Pune,3.8,19,Mid-Range
+REST_0128,Hart-Baker,Indian,Bangalore,4.5,14,Budget
+REST_0129,Gray PLC,Italian,Mumbai,4.7,34,Mid-Range
+REST_0130,Nguyen PLC,Biryani,Mumbai,3.0,42,Mid-Range
+REST_0131,Dixon Ltd,South Indian,Pune,3.7,26,Mid-Range
+REST_0132,"Chavez, Yoder and Spencer",Fast Food,Mumbai,3.8,42,Premium
+REST_0133,"Garcia, Brown and Melton",Desserts,Pune,4.8,34,Premium
+REST_0134,"Gonzales, Martinez and Harrison",Desserts,Chennai,4.0,42,Premium
+REST_0135,Bryant and Sons,Indian,Bangalore,3.5,18,Mid-Range
+REST_0136,Ramos Ltd,Healthy,Pune,3.8,36,Budget
+REST_0137,"Robinson, Cunningham and Aguilar",Healthy,Mumbai,3.9,34,Mid-Range
+REST_0138,Frye Inc,Chinese,Mumbai,4.3,13,Mid-Range
+REST_0139,White-Moore,Chinese,Hyderabad,3.1,18,Budget
+REST_0140,"Browning, Lewis and Jenkins",Desserts,Hyderabad,3.8,24,Mid-Range
+REST_0141,Moses Ltd,North Indian,Mumbai,4.3,25,Mid-Range
+REST_0142,Lloyd-Sandoval,Italian,Chennai,3.6,25,Budget
+REST_0143,"Jones, Turner and Tran",Chinese,Delhi,4.2,22,Mid-Range
+REST_0144,Young and Sons,South Indian,Pune,3.7,23,Budget
+REST_0145,Valdez-Park,Desserts,Hyderabad,4.5,31,Budget
+REST_0146,Clarke PLC,North Indian,Pune,3.1,30,Premium
+REST_0147,Flores LLC,Italian,Hyderabad,4.8,18,Mid-Range
+REST_0148,Butler-Burns,Healthy,Bangalore,3.3,13,Mid-Range
+REST_0149,"Ford, Manning and Snyder",Desserts,Bangalore,3.3,19,Budget
+REST_0150,Morton LLC,Cafe,Mumbai,4.7,44,Mid-Range
+REST_0151,Mcmahon PLC,North Indian,Bangalore,4.7,18,Budget
+REST_0152,Green-King,Indian,Bangalore,3.2,25,Mid-Range
+REST_0153,Carr-Hardy,Chinese,Delhi,4.8,27,Mid-Range
+REST_0154,Barry PLC,Fast Food,Chennai,3.5,19,Premium
+REST_0155,"Gonzales, Lopez and Thompson",Chinese,Mumbai,4.2,30,Budget
+REST_0156,Martin LLC,Italian,Delhi,3.1,24,Mid-Range
+REST_0157,Estrada PLC,Desserts,Mumbai,3.8,24,Mid-Range
+REST_0158,Wolf-Lozano,Healthy,Chennai,3.9,20,Budget
+REST_0159,"Rodriguez, Henry and Woodard",North Indian,Mumbai,4.2,29,Budget
+REST_0160,Taylor-Bean,Fast Food,Pune,4.1,43,Mid-Range
+REST_0161,"Sanchez, Hernandez and Burnett",Chinese,Pune,3.9,31,Mid-Range
+REST_0162,Taylor LLC,Biryani,Pune,4.9,27,Mid-Range
+REST_0163,Daniel-Barber,Cafe,Bangalore,3.4,25,Budget
+REST_0164,Kelley and Sons,Biryani,Chennai,3.3,14,Mid-Range
+REST_0165,Ware LLC,Cafe,Delhi,4.4,10,Budget
+REST_0166,"Burns, Cochran and Parks",Healthy,Delhi,3.1,28,Mid-Range
+REST_0167,Stone-Hunter,South Indian,Hyderabad,4.0,19,Mid-Range
+REST_0168,"Gonzales, Sutton and Steele",Cafe,Delhi,4.0,30,Mid-Range
+REST_0169,"Bush, Watson and Robertson",Fast Food,Pune,3.6,22,Mid-Range
+REST_0170,Young PLC,Cafe,Pune,4.9,33,Mid-Range
+REST_0171,Glass-Lindsey,North Indian,Hyderabad,3.6,32,Mid-Range
+REST_0172,Harris LLC,Chinese,Bangalore,3.6,32,Budget
+REST_0173,Young-Hughes,Chinese,Delhi,3.5,20,Budget
+REST_0174,Briggs PLC,Healthy,Chennai,3.3,11,Budget
+REST_0175,Rodriguez-Jones,Biryani,Hyderabad,3.7,15,Mid-Range
+REST_0176,Finley Ltd,Biryani,Delhi,4.4,20,Premium
+REST_0177,"Roach, Dillon and Johnson",South Indian,Bangalore,4.5,24,Mid-Range
+REST_0178,Day and Sons,Biryani,Chennai,4.6,18,Budget
+REST_0179,"Mcmahon, Curry and Beck",Healthy,Chennai,3.4,21,Budget
+REST_0180,Turner Group,Cafe,Bangalore,3.1,37,Budget
+REST_0181,Valdez-Moss,South Indian,Delhi,4.9,32,Budget
+REST_0182,Brown and Sons,Healthy,Mumbai,3.0,36,Mid-Range
+REST_0183,Ray Group,Indian,Delhi,4.9,33,Budget
+REST_0184,Clark PLC,Italian,Hyderabad,4.7,23,Budget
+REST_0185,Davis-Ponce,Biryani,Hyderabad,4.8,44,Budget
+REST_0186,Sanders Ltd,Fast Food,Delhi,3.8,36,Mid-Range
+REST_0187,Dennis Inc,Chinese,Pune,3.4,30,Mid-Range
+REST_0188,Moore Ltd,Italian,Hyderabad,4.2,22,Mid-Range
+REST_0189,"Choi, Ortiz and Goodwin",Biryani,Mumbai,4.5,17,Budget
+REST_0190,Brown PLC,Desserts,Pune,3.3,43,Mid-Range
+REST_0191,"Nunez, Wilson and Reyes",Healthy,Mumbai,4.6,32,Mid-Range
+REST_0192,Anderson and Sons,North Indian,Chennai,3.4,18,Budget
+REST_0193,Martinez Ltd,Cafe,Hyderabad,4.0,10,Budget
+REST_0194,Griffin Ltd,Healthy,Pune,4.7,25,Budget
+REST_0195,Stanley-Schaefer,Fast Food,Delhi,3.4,34,Mid-Range
+REST_0196,Randolph-Gonzalez,South Indian,Pune,3.5,27,Budget
+REST_0197,"Francis, Lewis and Carter",Indian,Chennai,3.1,43,Mid-Range
+REST_0198,Reynolds LLC,Healthy,Mumbai,3.3,12,Budget
+REST_0199,Herrera Ltd,Healthy,Chennai,3.3,29,Mid-Range
+REST_0200,Gibson Ltd,Healthy,Bangalore,3.4,28,Budget
+REST_0201,Frank-Garcia,Italian,Hyderabad,3.6,22,Mid-Range
+REST_0202,Thompson-Davis,Cafe,Delhi,4.6,26,Premium
+REST_0203,Clarke Ltd,Cafe,Mumbai,4.8,23,Premium
+REST_0204,Garrett-Taylor,Cafe,Chennai,3.8,39,Budget
+REST_0205,Heath-Ray,Desserts,Delhi,3.3,31,Budget
+REST_0206,Hendrix-Hernandez,Italian,Hyderabad,3.4,38,Mid-Range
+REST_0207,Bennett-Smith,North Indian,Delhi,4.5,11,Budget
+REST_0208,"Lee, Bradford and Vang",South Indian,Hyderabad,4.4,17,Mid-Range
+REST_0209,Griffith-Franco,Desserts,Hyderabad,4.9,23,Premium
+REST_0210,Cochran Ltd,Italian,Hyderabad,3.0,43,Mid-Range
+REST_0211,"Smith, Galvan and Baldwin",Indian,Chennai,4.5,22,Budget
+REST_0212,"Carlson, Anderson and Neal",Healthy,Hyderabad,4.0,19,Mid-Range
+REST_0213,Colon-Frank,Cafe,Delhi,4.8,17,Premium
+REST_0214,Novak Inc,Healthy,Bangalore,4.2,16,Mid-Range
+REST_0215,Hill Group,Italian,Delhi,3.9,22,Mid-Range
+REST_0216,Dunn-Fernandez,Chinese,Chennai,4.3,35,Premium
+REST_0217,Parker-Bradshaw,Fast Food,Hyderabad,4.7,41,Premium
+REST_0218,Mathis LLC,Desserts,Bangalore,3.6,28,Premium
+REST_0219,Beasley and Sons,North Indian,Chennai,3.2,24,Mid-Range
+REST_0220,Thomas Group,Cafe,Mumbai,3.9,11,Mid-Range
+REST_0221,Henderson LLC,Indian,Mumbai,3.4,28,Mid-Range
+REST_0222,"Martin, Hall and Simpson",Desserts,Mumbai,3.9,42,Budget
+REST_0223,Jackson PLC,South Indian,Bangalore,5.0,42,Mid-Range
+REST_0224,Ramos Ltd,North Indian,Delhi,4.1,10,Mid-Range
+REST_0225,Reynolds PLC,South Indian,Bangalore,4.4,37,Premium
+REST_0226,Gutierrez and Sons,Cafe,Bangalore,4.4,26,Premium
+REST_0227,Heath PLC,South Indian,Bangalore,4.6,15,Budget
+REST_0228,"Landry, Rodriguez and Flores",Italian,Mumbai,4.9,29,Mid-Range
+REST_0229,Carey Ltd,Fast Food,Pune,4.3,22,Mid-Range
+REST_0230,"May, Walker and Page",South Indian,Delhi,4.0,21,Premium
+REST_0231,Johnson-Brown,Chinese,Pune,3.6,39,Budget
+REST_0232,Jensen Group,North Indian,Pune,3.7,30,Mid-Range
+REST_0233,Elliott-Tate,Chinese,Bangalore,3.7,11,Mid-Range
+REST_0234,Richardson-Orozco,Fast Food,Delhi,3.6,27,Premium
+REST_0235,Dean-Wood,Indian,Pune,4.4,37,Mid-Range
+REST_0236,"Rhodes, Bolton and Watson",Fast Food,Hyderabad,4.2,13,Mid-Range
+REST_0237,Bridges-Bautista,Biryani,Bangalore,3.4,15,Premium
+REST_0238,Mendoza-Rodriguez,Desserts,Bangalore,4.9,18,Mid-Range
+REST_0239,Murray-Smith,Chinese,Bangalore,3.9,29,Budget
+REST_0240,Peters Inc,Italian,Hyderabad,4.1,39,Budget
+REST_0241,"Martinez, Clark and Shaffer",Indian,Hyderabad,4.4,13,Mid-Range
+REST_0242,"Sparks, Spencer and Garcia",Biryani,Mumbai,4.2,22,Budget
+REST_0243,Hill-Harding,Fast Food,Chennai,3.6,44,Mid-Range
+REST_0244,Martin-Black,Cafe,Delhi,4.6,39,Mid-Range
+REST_0245,"Smith, Davis and Acosta",Desserts,Chennai,3.2,13,Premium
+REST_0246,West-Hernandez,South Indian,Bangalore,4.1,34,Mid-Range
+REST_0247,Oneill Inc,Healthy,Pune,3.5,40,Mid-Range
+REST_0248,Bush-Ford,North Indian,Bangalore,4.2,21,Budget
+REST_0249,Romero Group,Cafe,Pune,3.4,24,Mid-Range
+REST_0250,Garcia-Brown,Chinese,Mumbai,4.5,35,Budget
+REST_0251,"Perez, Miller and Williams",Indian,Chennai,3.5,19,Mid-Range
+REST_0252,Ward-Schmidt,Indian,Bangalore,4.8,21,Mid-Range
+REST_0253,Vasquez-Gonzalez,Healthy,Chennai,4.7,31,Budget
+REST_0254,Thompson-Padilla,Indian,Mumbai,3.7,30,Budget
+REST_0255,Smith Group,Italian,Chennai,3.8,44,Mid-Range
+REST_0256,Bailey PLC,Chinese,Pune,4.4,16,Mid-Range
+REST_0257,"Kelly, Simmons and Jordan",Fast Food,Delhi,3.2,27,Mid-Range
+REST_0258,Crawford-Harris,Indian,Mumbai,3.2,36,Premium
+REST_0259,"Smith, Gonzalez and Lambert",Indian,Chennai,3.3,44,Premium
+REST_0260,Lawson and Sons,Fast Food,Bangalore,4.1,11,Mid-Range
+REST_0261,Weeks-Massey,Fast Food,Hyderabad,3.3,41,Budget
+REST_0262,Kim-Hernandez,Biryani,Hyderabad,3.6,24,Mid-Range
+REST_0263,Richards-Warren,Desserts,Mumbai,4.3,33,Mid-Range
+REST_0264,Lyons Group,Desserts,Hyderabad,3.0,29,Mid-Range
+REST_0265,Johnson LLC,Desserts,Delhi,3.4,19,Mid-Range
+REST_0266,Perry-Garcia,Healthy,Mumbai,4.9,33,Budget
+REST_0267,Sims-Johnson,Indian,Bangalore,4.3,33,Premium
+REST_0268,Pope Inc,Healthy,Bangalore,3.6,33,Mid-Range
+REST_0269,Chapman-Estrada,Cafe,Mumbai,3.1,43,Budget
+REST_0270,Sloan Inc,Desserts,Hyderabad,4.2,20,Budget
+REST_0271,Curry LLC,Indian,Hyderabad,3.4,35,Budget
+REST_0272,"Young, Tate and Arnold",Biryani,Bangalore,4.9,10,Mid-Range
+REST_0273,"Hart, Graves and Zimmerman",Healthy,Delhi,4.4,39,Mid-Range
+REST_0274,"Adams, Smith and Wright",Fast Food,Pune,4.9,27,Mid-Range
+REST_0275,"Jones, Mueller and Williams",Healthy,Hyderabad,4.7,35,Budget
+REST_0276,"Lynch, Johnson and Lawrence",Indian,Delhi,4.0,18,Budget
+REST_0277,"Greer, Underwood and Noble",Healthy,Hyderabad,4.3,18,Mid-Range
+REST_0278,Logan-Rice,North Indian,Pune,4.6,10,Budget
+REST_0279,Fowler-Wong,Fast Food,Mumbai,4.2,16,Mid-Range
+REST_0280,Ford Group,South Indian,Chennai,3.1,25,Budget
+REST_0281,"Martinez, Perry and Morrison",Biryani,Bangalore,3.9,20,Budget
+REST_0282,"Carter, Jenkins and Reyes",Cafe,Mumbai,3.3,34,Mid-Range
+REST_0283,Hernandez Group,Fast Food,Hyderabad,4.4,38,Premium
+REST_0284,Cisneros-Washington,Desserts,Pune,4.4,28,Budget
+REST_0285,"Adams, Hall and Thompson",Italian,Bangalore,5.0,27,Mid-Range
+REST_0286,Kim-Clark,Chinese,Chennai,4.3,38,Budget
+REST_0287,"Rasmussen, Santiago and Larson",Indian,Chennai,4.6,25,Mid-Range
+REST_0288,"Carroll, Wilson and Bishop",North Indian,Pune,3.5,17,Premium
+REST_0289,Jones LLC,Chinese,Pune,3.7,43,Budget
+REST_0290,Stephenson Ltd,Desserts,Hyderabad,4.8,15,Budget
+REST_0291,Johnson Group,Cafe,Bangalore,4.5,39,Budget
+REST_0292,Robertson PLC,Fast Food,Hyderabad,4.3,43,Mid-Range
+REST_0293,Garcia Group,Healthy,Chennai,3.5,30,Mid-Range
+REST_0294,Randall Ltd,Fast Food,Mumbai,4.4,21,Budget
+REST_0295,"Hopkins, Mccoy and Guerrero",Fast Food,Mumbai,4.8,15,Budget
+REST_0296,Davis-Galvan,Desserts,Delhi,3.5,15,Premium
+REST_0297,"Acevedo, Lloyd and Young",Desserts,Chennai,4.4,13,Mid-Range
+REST_0298,"Miles, Gilbert and Palmer",South Indian,Chennai,3.8,18,Mid-Range
+REST_0299,"Dyer, Deleon and West",Italian,Hyderabad,3.2,14,Premium
+REST_0300,Merritt Inc,Chinese,Delhi,4.5,19,Budget
+REST_0301,Estes-Simon,Healthy,Pune,3.3,17,Premium
+REST_0302,"Gordon, Matthews and Roberts",Healthy,Delhi,3.5,32,Premium
+REST_0303,"Romero, Ochoa and York",South Indian,Bangalore,4.6,13,Budget
+REST_0304,"Reilly, Shannon and Torres",Desserts,Hyderabad,4.5,16,Mid-Range
+REST_0305,Martin Inc,Biryani,Pune,3.5,15,Mid-Range
+REST_0306,Arroyo-Stephenson,Italian,Pune,4.9,24,Premium
+REST_0307,"Palmer, Ho and Duncan",South Indian,Mumbai,3.4,44,Budget
+REST_0308,Compton-Brooks,Healthy,Bangalore,5.0,41,Mid-Range
+REST_0309,Ryan Inc,Fast Food,Delhi,4.5,23,Premium
+REST_0310,Green Inc,Italian,Mumbai,3.8,44,Mid-Range
+REST_0311,Wells-Kennedy,Biryani,Chennai,3.3,20,Premium
+REST_0312,Poole and Sons,Desserts,Hyderabad,3.6,19,Mid-Range
+REST_0313,James Inc,South Indian,Delhi,3.4,26,Premium
+REST_0314,Larson-Davis,Desserts,Chennai,4.2,22,Budget
+REST_0315,"Contreras, Villa and Dixon",South Indian,Pune,3.7,43,Mid-Range
+REST_0316,Craig-Garza,Healthy,Delhi,3.6,14,Mid-Range
+REST_0317,Greene Group,Biryani,Mumbai,4.5,19,Mid-Range
+REST_0318,"Mckee, Hernandez and Barber",South Indian,Bangalore,3.5,41,Budget
+REST_0319,Lane-Duarte,Healthy,Mumbai,4.2,21,Mid-Range
+REST_0320,Beck-Williams,South Indian,Hyderabad,3.4,22,Budget
+REST_0321,Chapman and Sons,Desserts,Hyderabad,4.4,30,Budget
+REST_0322,"Wilson, Conway and Davis",Fast Food,Delhi,4.3,42,Budget
+REST_0323,"Henderson, Gomez and Williams",Healthy,Mumbai,4.6,41,Premium
+REST_0324,"May, Thompson and Mitchell",North Indian,Bangalore,3.1,21,Budget
+REST_0325,"Tran, Walker and Sharp",North Indian,Pune,3.4,44,Mid-Range
+REST_0326,Rodriguez-Galvan,Italian,Hyderabad,3.3,37,Budget
+REST_0327,"Yates, Ballard and Santiago",Italian,Bangalore,3.4,22,Mid-Range
+REST_0328,White-Bowman,Fast Food,Chennai,3.2,21,Mid-Range
+REST_0329,"Howe, Miles and Campbell",Indian,Delhi,4.1,31,Mid-Range
+REST_0330,"Bennett, Payne and Le",North Indian,Bangalore,4.2,11,Mid-Range
+REST_0331,"Patterson, Baker and Hunt",Indian,Delhi,4.7,38,Mid-Range
+REST_0332,Brown Inc,Fast Food,Chennai,3.8,22,Mid-Range
+REST_0333,Hoffman Inc,Biryani,Bangalore,4.1,44,Mid-Range
+REST_0334,Thomas-Zavala,North Indian,Bangalore,5.0,22,Mid-Range
+REST_0335,Carpenter-Sanchez,Desserts,Pune,4.1,43,Mid-Range
+REST_0336,"Russell, Daniels and Martinez",Fast Food,Chennai,4.1,28,Budget
+REST_0337,"Ponce, Choi and Osborne",Healthy,Mumbai,5.0,18,Premium
+REST_0338,Nichols-Patel,Cafe,Bangalore,5.0,40,Premium
+REST_0339,"Perez, Williams and Graham",Desserts,Pune,3.8,42,Budget
+REST_0340,Foster-Hernandez,South Indian,Bangalore,4.3,36,Premium
+REST_0341,"Wallace, Johnston and Coleman",North Indian,Pune,4.0,11,Mid-Range
+REST_0342,"Whitaker, Davis and Jones",South Indian,Hyderabad,4.4,24,Mid-Range
+REST_0343,Willis Ltd,North Indian,Mumbai,4.9,28,Budget
+REST_0344,Howard PLC,Indian,Bangalore,3.6,40,Premium
+REST_0345,"Briggs, Lutz and Marks",Fast Food,Chennai,4.6,25,Mid-Range
+REST_0346,"Russell, Hall and Alvarez",Healthy,Delhi,4.3,24,Budget
+REST_0347,Kline-Peterson,Fast Food,Chennai,3.6,15,Mid-Range
+REST_0348,Williams LLC,Chinese,Mumbai,4.6,23,Mid-Range
+REST_0349,Hawkins-Davis,North Indian,Hyderabad,3.9,36,Mid-Range
+REST_0350,Chan-Graves,Chinese,Hyderabad,3.2,28,Mid-Range
+REST_0351,Ward LLC,Italian,Hyderabad,5.0,13,Mid-Range
+REST_0352,Simpson-Baker,Biryani,Pune,3.9,35,Mid-Range
+REST_0353,"Davis, Stewart and Johnson",Fast Food,Chennai,4.1,18,Premium
+REST_0354,Terry LLC,Indian,Delhi,4.6,24,Premium
+REST_0355,French Group,Healthy,Delhi,4.9,13,Mid-Range
+REST_0356,Bruce-Harrison,North Indian,Pune,4.7,35,Premium
+REST_0357,"Washington, Buck and Adkins",Healthy,Bangalore,4.1,27,Premium
+REST_0358,"Martinez, Green and Medina",Italian,Pune,4.1,44,Budget
+REST_0359,"Mccoy, Payne and Huber",South Indian,Delhi,3.6,38,Premium
+REST_0360,"Smith, Morales and Whitaker",Healthy,Delhi,3.9,33,Budget
+REST_0361,Davis Inc,North Indian,Bangalore,4.9,13,Budget
+REST_0362,Nelson-Black,Chinese,Chennai,4.5,30,Mid-Range
+REST_0363,Cobb LLC,Indian,Chennai,3.0,16,Mid-Range
+REST_0364,"Lopez, Foster and Bennett",Healthy,Mumbai,3.2,32,Mid-Range
+REST_0365,Gardner-Jensen,Indian,Chennai,4.8,30,Mid-Range
+REST_0366,"Williamson, Herman and Hale",South Indian,Hyderabad,4.7,10,Budget
+REST_0367,"Foster, Montgomery and Alexander",Indian,Hyderabad,4.0,34,Premium
+REST_0368,"James, Edwards and Stafford",South Indian,Mumbai,4.2,40,Mid-Range
+REST_0369,Murphy PLC,South Indian,Delhi,3.6,14,Premium
+REST_0370,Werner-Lara,Biryani,Mumbai,4.6,40,Budget
+REST_0371,Rodriguez PLC,Biryani,Bangalore,4.2,10,Mid-Range
+REST_0372,Bowen Ltd,Cafe,Mumbai,4.4,39,Mid-Range
+REST_0373,Brown Ltd,Indian,Mumbai,3.7,27,Mid-Range
+REST_0374,Vang-Sanchez,Healthy,Pune,3.9,17,Budget
+REST_0375,Small-Williams,Indian,Hyderabad,3.4,35,Mid-Range
+REST_0376,Jones Inc,South Indian,Bangalore,4.9,24,Budget
+REST_0377,Vega-Brown,Biryani,Pune,4.9,28,Mid-Range
+REST_0378,"Medina, Wise and Aguirre",Desserts,Bangalore,4.6,19,Premium
+REST_0379,Fisher and Sons,Chinese,Mumbai,4.9,33,Budget
+REST_0380,Daugherty-Holland,Indian,Pune,4.3,25,Mid-Range
+REST_0381,Robertson LLC,Fast Food,Pune,3.5,40,Mid-Range
+REST_0382,Watson-Brown,Fast Food,Bangalore,4.5,25,Budget
+REST_0383,Smith-Johnson,Cafe,Bangalore,3.7,25,Budget
+REST_0384,"Curtis, Turner and Taylor",North Indian,Chennai,3.9,37,Budget
+REST_0385,"Mata, Wright and Williams",Indian,Bangalore,3.5,29,Budget
+REST_0386,Lutz-Fleming,Indian,Pune,3.8,44,Budget
+REST_0387,Floyd-Yang,Italian,Delhi,4.4,18,Budget
+REST_0388,"Austin, Reynolds and Jenkins",South Indian,Bangalore,3.2,19,Budget
+REST_0389,Mccormick-Baker,North Indian,Hyderabad,3.2,27,Mid-Range
+REST_0390,Wilkins LLC,South Indian,Chennai,4.4,24,Mid-Range
+REST_0391,Henderson-Diaz,South Indian,Hyderabad,4.6,39,Mid-Range
+REST_0392,Morgan-Stafford,Healthy,Hyderabad,4.1,41,Mid-Range
+REST_0393,"Hayes, Benton and Tate",Chinese,Delhi,3.4,36,Budget
+REST_0394,Lee PLC,Indian,Chennai,3.9,36,Mid-Range
+REST_0395,"Johnson, Anderson and Vincent",North Indian,Mumbai,4.5,28,Budget
+REST_0396,Scott-Sullivan,Healthy,Pune,4.4,19,Mid-Range
+REST_0397,Logan-Dickerson,Biryani,Pune,3.2,15,Premium
+REST_0398,Townsend LLC,Desserts,Bangalore,4.9,33,Budget
+REST_0399,"Roberts, Rodriguez and Chen",South Indian,Pune,3.4,18,Mid-Range
+REST_0400,"Franklin, Perez and Brown",Cafe,Delhi,3.4,36,Mid-Range
+REST_0401,"Frederick, Coleman and Foley",Fast Food,Pune,3.9,16,Mid-Range
+REST_0402,Thompson LLC,North Indian,Delhi,3.7,15,Budget
+REST_0403,Richmond Group,Italian,Mumbai,5.0,42,Budget
+REST_0404,Brandt-Mendoza,Indian,Delhi,3.2,30,Premium
+REST_0405,"Wells, Morales and Gallagher",Fast Food,Mumbai,3.6,26,Budget
+REST_0406,"Jones, Johnson and Miller",Healthy,Mumbai,3.8,40,Mid-Range
+REST_0407,Fletcher-Garcia,Fast Food,Mumbai,4.0,20,Premium
+REST_0408,Bartlett-Christian,Indian,Delhi,3.0,37,Premium
+REST_0409,Ferguson-Holmes,Fast Food,Mumbai,3.2,14,Budget
+REST_0410,Holder-Smith,Biryani,Delhi,3.5,21,Budget
+REST_0411,"Smith, Wells and Black",Italian,Chennai,4.1,12,Budget
+REST_0412,Olson-Simpson,Cafe,Mumbai,4.5,11,Mid-Range
+REST_0413,"Anderson, Baxter and Thompson",North Indian,Delhi,4.4,35,Mid-Range
+REST_0414,"Khan, Howard and Galvan",Indian,Delhi,4.1,11,Premium
+REST_0415,Galvan LLC,Fast Food,Delhi,3.8,21,Mid-Range
+REST_0416,Taylor-Higgins,Italian,Bangalore,4.7,11,Mid-Range
+REST_0417,Farrell-Little,Indian,Bangalore,3.9,25,Mid-Range
+REST_0418,Jones-Cross,Italian,Mumbai,3.6,39,Budget
+REST_0419,Brown PLC,Fast Food,Pune,4.3,13,Budget
+REST_0420,Perez-Wolf,South Indian,Chennai,4.4,20,Budget
+REST_0421,Peterson-Jordan,North Indian,Pune,3.8,33,Mid-Range
+REST_0422,"Chapman, Cruz and Goodwin",Chinese,Mumbai,3.1,27,Mid-Range
+REST_0423,Murray LLC,Chinese,Hyderabad,3.2,36,Budget
+REST_0424,"Jackson, Lucero and Gould",North Indian,Hyderabad,4.7,11,Mid-Range
+REST_0425,Collins Inc,South Indian,Chennai,3.1,24,Budget
+REST_0426,"Grant, Potter and Gordon",Indian,Chennai,4.2,20,Budget
+REST_0427,Cox-Goodwin,Italian,Chennai,3.4,36,Premium
+REST_0428,Williams-Lowe,South Indian,Bangalore,3.5,32,Premium
+REST_0429,Scott-Delgado,Chinese,Bangalore,3.5,44,Budget
+REST_0430,Pearson-Morgan,Indian,Hyderabad,3.1,39,Mid-Range
+REST_0431,Kane Inc,Healthy,Chennai,3.4,33,Mid-Range
+REST_0432,Taylor and Sons,South Indian,Delhi,4.3,28,Budget
+REST_0433,Michael Group,Chinese,Pune,4.0,38,Mid-Range
+REST_0434,Carrillo-Mendez,Cafe,Hyderabad,4.6,22,Budget
+REST_0435,"Simon, Henry and Bentley",Fast Food,Chennai,3.1,32,Budget
+REST_0436,"Ochoa, Miller and Gonzales",Italian,Delhi,4.8,21,Budget
+REST_0437,Duran-Sanchez,Biryani,Chennai,5.0,38,Budget
+REST_0438,Newman-Gregory,Indian,Mumbai,3.0,15,Budget
+REST_0439,Burns Inc,Cafe,Delhi,4.9,32,Budget
+REST_0440,Dillon PLC,Fast Food,Pune,3.5,40,Mid-Range
+REST_0441,"Gray, Jackson and Jones",Biryani,Mumbai,4.4,30,Mid-Range
+REST_0442,Gomez-Smith,Cafe,Bangalore,3.6,33,Budget
+REST_0443,"Brown, Bradford and Lawson",South Indian,Hyderabad,4.0,17,Budget
+REST_0444,Rivers-Serrano,Fast Food,Chennai,4.0,18,Budget
+REST_0445,Murphy-Reid,Fast Food,Hyderabad,3.7,31,Premium
+REST_0446,Hughes and Sons,Chinese,Pune,4.4,13,Budget
+REST_0447,Ball-Shaw,Desserts,Chennai,4.2,22,Premium
+REST_0448,Adams and Sons,Fast Food,Mumbai,4.0,43,Mid-Range
+REST_0449,Abbott-Ibarra,Chinese,Delhi,5.0,12,Premium
+REST_0450,Johnson Ltd,Healthy,Delhi,4.9,37,Mid-Range
+REST_0451,"Yang, Robertson and Espinoza",Cafe,Chennai,4.9,35,Budget
+REST_0452,Alexander-Wagner,Biryani,Mumbai,4.8,43,Mid-Range
+REST_0453,"Stein, Kirby and Reed",Italian,Chennai,3.5,24,Mid-Range
+REST_0454,Ramirez LLC,Biryani,Chennai,3.7,17,Mid-Range
+REST_0455,"Moses, Green and Simmons",Indian,Chennai,3.5,44,Mid-Range
+REST_0456,"Clark, Nichols and Ward",Indian,Delhi,5.0,33,Budget
+REST_0457,Alvarez PLC,Fast Food,Pune,3.3,13,Mid-Range
+REST_0458,Cole PLC,Fast Food,Chennai,3.7,21,Premium
+REST_0459,Smith Ltd,Fast Food,Delhi,3.4,28,Premium
+REST_0460,"Campos, Mcbride and Caldwell",Healthy,Bangalore,3.4,24,Mid-Range
+REST_0461,Schneider Inc,North Indian,Mumbai,3.5,39,Budget
+REST_0462,Herrera PLC,Italian,Bangalore,4.3,21,Budget
+REST_0463,"Guerrero, Sawyer and Moss",North Indian,Chennai,3.2,28,Mid-Range
+REST_0464,"Bradley, Coleman and Willis",Chinese,Delhi,4.1,43,Mid-Range
+REST_0465,"Frank, Dyer and Duran",Chinese,Mumbai,4.6,16,Premium
+REST_0466,"Brown, Kaiser and Edwards",Biryani,Hyderabad,4.5,37,Mid-Range
+REST_0467,"Warner, Monroe and Garcia",Italian,Mumbai,3.3,37,Premium
+REST_0468,Becker-King,Biryani,Mumbai,4.8,38,Mid-Range
+REST_0469,Johnson Inc,Italian,Chennai,4.5,29,Mid-Range
+REST_0470,"Downs, Fernandez and Stuart",Chinese,Bangalore,3.0,20,Mid-Range
+REST_0471,"King, Adams and Conway",Fast Food,Bangalore,4.5,32,Budget
+REST_0472,"Wong, Vargas and Martin",Fast Food,Hyderabad,4.5,29,Mid-Range
+REST_0473,Allen Inc,Italian,Chennai,4.0,29,Premium
+REST_0474,Daugherty Ltd,Healthy,Mumbai,3.1,20,Budget
+REST_0475,"Dunn, Johnson and Mora",North Indian,Pune,4.2,11,Mid-Range
+REST_0476,Acevedo PLC,South Indian,Bangalore,4.5,22,Budget
+REST_0477,Lucero PLC,North Indian,Bangalore,3.5,22,Mid-Range
+REST_0478,"Glass, Joseph and Hawkins",Desserts,Delhi,4.3,24,Mid-Range
+REST_0479,Jackson Inc,South Indian,Mumbai,3.7,40,Premium
+REST_0480,Velasquez Inc,Fast Food,Chennai,4.1,32,Mid-Range
+REST_0481,Hall Inc,Biryani,Bangalore,3.8,31,Mid-Range
+REST_0482,Brown PLC,South Indian,Chennai,3.6,25,Budget
+REST_0483,Murray-Gray,Fast Food,Mumbai,4.7,38,Mid-Range
+REST_0484,Kent PLC,South Indian,Mumbai,4.5,29,Mid-Range
+REST_0485,"Carlson, Parrish and Gillespie",Fast Food,Bangalore,3.7,37,Mid-Range
+REST_0486,"Castillo, Hughes and Smith",Desserts,Hyderabad,3.9,36,Budget
+REST_0487,Meyers and Sons,Desserts,Chennai,4.4,38,Premium
+REST_0488,Reyes-Davis,Indian,Chennai,4.6,14,Mid-Range
+REST_0489,Lowery and Sons,Italian,Delhi,4.4,11,Premium
+REST_0490,"Roberts, Flores and Sanchez",Fast Food,Mumbai,4.1,29,Mid-Range
+REST_0491,Lawrence Inc,Chinese,Mumbai,4.9,22,Budget
+REST_0492,Hill-Logan,South Indian,Bangalore,4.5,35,Mid-Range
+REST_0493,"May, Lee and Parker",Desserts,Bangalore,3.2,44,Premium
+REST_0494,"Stewart, Rhodes and Davis",Chinese,Bangalore,4.1,17,Mid-Range
+REST_0495,Gonzalez Inc,Healthy,Delhi,3.8,37,Mid-Range
+REST_0496,Conley-Powell,Biryani,Hyderabad,4.6,24,Premium
+REST_0497,Smith LLC,North Indian,Bangalore,3.1,17,Budget
+REST_0498,Cisneros-Chapman,Desserts,Bangalore,3.8,20,Budget
+REST_0499,Flowers-Rivera,Chinese,Pune,3.6,38,Mid-Range
+REST_0500,"Williams, Reynolds and Prince",South Indian,Bangalore,3.3,14,Budget
