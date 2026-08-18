@@ -376,42 +376,154 @@ review_orders = completed_orders[
 
 NUM_REVIEWS = len(review_orders)
 
-positive_reviews = [
-    "Excellent food and very fast delivery",
-    "Amazing experience, the food was delicious",
-    "Great service and friendly delivery driver",
-    "Food arrived hot and fresh",
-    "Really enjoyed the meal, will order again",
-    "Perfect delivery and excellent food",
-    "Very good experience",
-    "Loved the food and quick delivery",
-    "Great restaurant and excellent service",
-    "The food was fresh and tasty"
+# ------------------------------------------------------------
+# Review components
+# ------------------------------------------------------------
+
+positive_openings = [
+    "I really enjoyed",
+    "I loved",
+    "I was very happy with",
+    "I had a great experience with",
+    "I was impressed by",
+    "I thoroughly enjoyed",
+    "I was pleased with",
+    "I had an excellent experience with"
 ]
 
-negative_reviews = [
-    "Food arrived cold and late",
-    "Very slow delivery and poor service",
-    "The food was disappointing",
-    "Order arrived much later than expected",
-    "Food quality was poor",
-    "The delivery was extremely late",
-    "Restaurant took too long to prepare the food",
-    "Food was cold when it arrived",
-    "Very bad experience",
-    "Not happy with the service"
+positive_food = [
+    "the food",
+    "the meal",
+    "the dishes",
+    "the food quality",
+    "my meal",
+    "the overall food"
 ]
 
-neutral_reviews = [
-    "Food was okay",
-    "Average experience",
-    "The order was acceptable",
-    "Nothing special but it was fine",
-    "Food was decent",
-    "Delivery was normal",
-    "It was an average experience",
-    "The meal was satisfactory"
+positive_quality = [
+    "which was fresh and delicious",
+    "which tasted great",
+    "which was flavorful and fresh",
+    "which was hot and well prepared",
+    "which exceeded my expectations",
+    "which was absolutely delicious",
+    "which had excellent quality"
 ]
+
+positive_delivery = [
+    "The delivery was quick and smooth.",
+    "My order arrived on time.",
+    "The delivery was faster than expected.",
+    "The order arrived hot and fresh.",
+    "The delivery experience was excellent.",
+    "My order arrived without any issues."
+]
+
+positive_service = [
+    "The driver was polite and professional.",
+    "The delivery driver was friendly.",
+    "The restaurant provided excellent service.",
+    "The ordering experience was very smooth.",
+    "The service was quick and professional.",
+    "Everything was handled very well."
+]
+
+negative_openings = [
+    "I was disappointed with",
+    "I was unhappy with",
+    "I had a poor experience with",
+    "I was frustrated by",
+    "I was not satisfied with",
+    "I regret ordering",
+    "I had a terrible experience with"
+]
+
+negative_food = [
+    "the food",
+    "the meal",
+    "my order",
+    "the food quality",
+    "the dishes",
+    "the meal quality"
+]
+
+negative_quality = [
+    "which was cold and poorly prepared",
+    "which lacked flavor",
+    "which was disappointing",
+    "which did not taste fresh",
+    "which was below expectations",
+    "which was poorly prepared",
+    "which arrived in poor condition"
+]
+
+negative_delivery = [
+    "The delivery was extremely late.",
+    "My order arrived much later than expected.",
+    "The delivery took far too long.",
+    "The order arrived cold.",
+    "The delivery experience was frustrating.",
+    "My order was delayed significantly."
+]
+
+negative_service = [
+    "The driver was not helpful.",
+    "The delivery service was poor.",
+    "The restaurant took too long to prepare the food.",
+    "The ordering experience was frustrating.",
+    "The service was disappointing.",
+    "There were problems with the delivery."
+]
+
+neutral_openings = [
+    "I found",
+    "I thought",
+    "Overall,",
+    "In general,",
+    "My experience with",
+    "I would describe",
+    "The experience with"
+]
+
+neutral_food = [
+    "the food",
+    "the meal",
+    "my order",
+    "the food quality",
+    "the dishes",
+    "the overall meal"
+]
+
+neutral_quality = [
+    "to be average",
+    "to be acceptable",
+    "to be reasonable",
+    "to be okay",
+    "to be satisfactory",
+    "to be neither good nor bad"
+]
+
+neutral_delivery = [
+    "The delivery was normal.",
+    "The order arrived as expected.",
+    "The delivery time was reasonable.",
+    "The order arrived without major issues.",
+    "The delivery experience was average.",
+    "The delivery was acceptable."
+]
+
+neutral_service = [
+    "The service was satisfactory.",
+    "The restaurant service was average.",
+    "The driver was fine.",
+    "The ordering experience was normal.",
+    "Nothing stood out about the service.",
+    "The overall experience was ordinary."
+]
+
+# ------------------------------------------------------------
+# Generate reviews
+# ------------------------------------------------------------
 
 review_text = []
 sentiments = []
@@ -424,38 +536,81 @@ for _ in range(NUM_REVIEWS):
     )
 
     if sentiment == "Positive":
-        review_text.append(
-            random.choice(positive_reviews)
+
+        review = (
+            random.choice(positive_openings)
+            + " "
+            + random.choice(positive_food)
+            + " "
+            + random.choice(positive_quality)
+            + ". "
+            + random.choice(positive_delivery)
+            + " "
+            + random.choice(positive_service)
         )
 
     elif sentiment == "Negative":
-        review_text.append(
-            random.choice(negative_reviews)
+
+        review = (
+            random.choice(negative_openings)
+            + " "
+            + random.choice(negative_food)
+            + " "
+            + random.choice(negative_quality)
+            + ". "
+            + random.choice(negative_delivery)
+            + " "
+            + random.choice(negative_service)
         )
 
     else:
-        review_text.append(
-            random.choice(neutral_reviews)
+
+        review = (
+            random.choice(neutral_openings)
+            + " "
+            + random.choice(neutral_food)
+            + " "
+            + random.choice(neutral_quality)
+            + ". "
+            + random.choice(neutral_delivery)
+            + " "
+            + random.choice(neutral_service)
         )
 
+    review_text.append(review)
     sentiments.append(sentiment)
 
+
+# ------------------------------------------------------------
+# Create reviews dataframe
+# ------------------------------------------------------------
 
 reviews = pd.DataFrame({
     "review_id": [
         f"REV_{i:06d}" for i in range(1, NUM_REVIEWS + 1)
     ],
+
     "order_id": review_orders["order_id"].values,
+
     "customer_id": review_orders["customer_id"].values,
+
     "restaurant_id": review_orders["restaurant_id"].values,
+
     "rating": np.random.choice(
         [1, 2, 3, 4, 5],
         NUM_REVIEWS,
         p=[0.05, 0.08, 0.12, 0.30, 0.45]
     ),
+
     "review_text": review_text,
+
     "sentiment": sentiments
 })
+
+
+# ------------------------------------------------------------
+# Save dataset
+# ------------------------------------------------------------
 
 reviews.to_csv(
     os.path.join(DATA_DIR, "reviews.csv"),
