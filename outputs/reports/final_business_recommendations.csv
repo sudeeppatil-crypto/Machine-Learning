@@ -1,0 +1,7 @@
+Area,Data_Background,Recommendation
+Customer Retention,High-Value Frequent Customers generate 57.32% of total revenue,"Prioritize retention programs, loyalty rewards, and personalized offers for high-value customers"
+Customer Growth,Low-Engagement Customers have lower average spending and ordering frequency,Use targeted promotions to increase order frequency among low-engagement customers
+Restaurant Operations,"Restaurant clusters show different order-volume patterns, but current performance labels need reconsideration","Re-profile restaurant clusters and monitor cancellation, delivery time, preparation time, and ratings before intervention"
+Delivery Operations,High traffic and stormy weather have the strongest positive association with delivery time,Improve delivery ETA estimates and proactively allocate drivers during high-traffic or stormy conditions
+Capacity Planning,Demand is relatively stable with a modest peak around 16:00,"Use demand forecasts for flexible driver scheduling, with additional monitoring around higher-demand hours"
+Customer Experience,Sentiment analysis identifies negative reviews and complaint themes,Use recurring negative sentiment themes to prioritize restaurant and delivery-service improvements

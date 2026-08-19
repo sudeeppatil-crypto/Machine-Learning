@@ -1,0 +1,6 @@
+ML_Component,Selected_Model,Key_Result,Business_Use
+Customer Segmentation,K-Means (K=2),High-Value Frequent Customers generated 57.32% of revenue,Target retention and personalized offers
+Restaurant Segmentation,K-Means (K=2),Restaurant clusters require label reinterpretation based on actual business metrics,Monitor restaurant operational patterns
+Sentiment Analysis,Logistic Regression,Identified customer sentiment and complaint themes,Identify customer dissatisfaction drivers
+Delivery Time Prediction,Linear Regression,"R² = 0.942, MAE = 3.96 minutes",Improve delivery estimates and operations
+Demand Forecasting,"ARIMA(1,0,1)",RMSE = 2.34 orders/hour; modest demand peak at 16:00,Plan driver capacity

@@ -1,0 +1,8 @@
+Metric,Value
+Selected forecasting model,"ARIMA(1,0,1)"
+Best model RMSE,2.34
+Best model MAPE,47.31%
+Top peak hour,16
+Average demand at top peak hour,5.88
+Highest-demand day,Monday
+Weekend average demand,5.65

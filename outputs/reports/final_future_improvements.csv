@@ -1,0 +1,8 @@
+Area,Future_Improvement
+Data,Use real production data over a longer period and include more geographic and operational variables.
+Customer Segmentation,Test additional clustering approaches and periodically retrain segments as customer behaviour changes.
+Restaurant Analysis,Develop performance scores using multiple KPIs instead of assigning labels based only on cluster membership.
+Sentiment Analysis,"Experiment with transformer-based models and improve handling of context, sarcasm, and food-delivery-specific language."
+Delivery Prediction,"Include driver availability, live traffic, restaurant workload, route information, and geographic features."
+Demand Forecasting,"Include holidays, promotions, events, weather forecasts, and longer historical data."
+Deployment,"Build an automated pipeline and dashboard for scheduled retraining, prediction, and business monitoring."
